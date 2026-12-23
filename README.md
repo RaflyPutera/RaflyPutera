@@ -1,16 +1,23 @@
-## Hi there 👋
+<p align="center">
+  <img src="assets/profile-banner.svg" alt="Rafly Putera — Senior Software Engineer" width="100%" />
+</p>
 
-<!--
-**RaflyPutera/RaflyPutera** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior software engineer based in Taipei, building software across full-stack systems, cloud infrastructure and applied AI.
 
-Here are some ideas to get you started:
+### Focus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Applied AI & agentic workflows** — integrating LLMs, agents and automation into products and engineering.
+- **Systems & architecture** — designing maintainable applications, APIs and cloud integrations.
+- **Technical leadership** — bridging complex requirements and reliable production delivery.
+
+### Toolbox
+
+**Languages & frameworks** · `TypeScript` `Python` `Node.js` `React` `Next.js` `FastAPI`
+
+**Infrastructure & data** · `PostgreSQL` `Google Cloud` `AWS` `Docker` `Git`
+
+**AI & automation** · `LLM Integration` `Agentic Workflows` `RAG` `CI/CD`
+
+---
+
+[LinkedIn](https://www.linkedin.com/in/raflyputera/)
