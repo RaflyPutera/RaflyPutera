@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="330" viewBox="0 0 1100 330" role="img" aria-labelledby="title desc">
+  <title id="title">Systems that think.</title>
+  <desc id="desc">A bold, dark editorial graphic with a red-orange generative wireframe, focused on applied AI and software architecture.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101114"/><stop offset="1" stop-color="#191519"/></linearGradient>
+    <radialGradient id="flare" cx="75%" cy="50%" r="48%"><stop stop-color="#9b271f" stop-opacity=".38"/><stop offset="1" stop-color="#111216" stop-opacity="0"/></radialGradient>
+    <linearGradient id="hot" x1="0" y1="0" x2="1" y2=".8"><stop stop-color="#ffbb70"/><stop offset=".43" stop-color="#ff6247"/><stop offset="1" stop-color="#741c31"/></linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#eee5df" stroke-width="1" stroke-opacity=".035"/></pattern>
+    <clipPath id="edge"><rect width="1100" height="330" rx="14"/></clipPath>
+    <clipPath id="orb"><circle cx="854" cy="170" r="116"/></clipPath>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="1100" height="330" fill="url(#bg)"/>
+    <rect width="1100" height="330" fill="url(#flare)"/>
+    <rect width="1100" height="330" fill="url(#grid)"/>
+    <path d="M0 0H1100V2H0Z" fill="#ff6247"/>
+    <path d="M640 0H1100V330H510Z" fill="#ed5942" opacity=".027"/>
+    <path d="M700 0L530 330M730 0L560 330M1090 0L920 330M1120 0L950 330" stroke="#ff6247" stroke-opacity=".10"/>
+    <g fill="none" stroke="#ff6247" stroke-width="1" opacity=".45">
+      <path d="M22 35V20H37M1062 20H1078V35M22 295V310H37M1062 310H1078V295"/>
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="48" y="55" fill="#ff805f" font-size="12" font-weight="700" letter-spacing="4">01 / ENGINEERING FOCUS</text>
+      <text x="44" y="133" fill="#f6f0e9" font-size="78" font-weight="800" letter-spacing="-4">SYSTEMS</text>
+      <text x="44" y="207" fill="#f6f0e9" font-size="78" font-weight="800" letter-spacing="-4">THAT THINK<tspan fill="#ff6247">.</tspan></text>
+      <rect x="48" y="237" width="36" height="3.5" fill="#ff6247"/>
+      <text x="48" y="269" fill="#bcb4b2" font-size="17" letter-spacing="1.4">SOFTWARE ARCHITECTURE  /  APPLIED AI  /  AUTOMATION</text>
+    </g>
+    <g fill="none" stroke="#ff7558">
+      <circle cx="854" cy="170" r="140" stroke-opacity=".15" stroke-dasharray="2 8"/>
+      <circle cx="854" cy="170" r="125" stroke-opacity=".20"/>
+      <circle cx="854" cy="170" r="116" fill="#241619" fill-opacity=".7" stroke="url(#hot)" stroke-width="1.8"/>
+      <g clip-path="url(#orb)">
+        <ellipse cx="854" cy="70" rx="58.8" ry="14.1" stroke-opacity="0.36" stroke-width="0.9"/><ellipse cx="854" cy="95" rx="88.5" ry="21.2" stroke-opacity="0.36" stroke-width="0.9"/><ellipse cx="854" cy="120" rx="104.7" ry="25.1" stroke-opacity="0.36" stroke-width="0.9"/><ellipse cx="854" cy="145" rx="113.3" ry="27.2" stroke-opacity="0.36" stroke-width="0.9"/><ellipse cx="854" cy="170" rx="116.0" ry="27.8" stroke-opacity="0.8" stroke-width="1.4"/><ellipse cx="854" cy="195" rx="113.3" ry="27.2" stroke-opacity="0.36" stroke-width="0.9"/><ellipse cx="854" cy="220" rx="104.7" ry="25.1" stroke-opacity="0.36" stroke-width="0.9"/><ellipse cx="854" cy="245" rx="88.5" ry="21.2" stroke-opacity="0.36" stroke-width="0.9"/><ellipse cx="854" cy="270" rx="58.8" ry="14.1" stroke-opacity="0.36" stroke-width="0.9"/>
+        <ellipse cx="854" cy="170" rx="22" ry="116" transform="rotate(-18 854 170)" stroke-opacity="0.25" stroke-width="1.05"/><ellipse cx="854" cy="170" rx="47" ry="116" transform="rotate(-6 854 170)" stroke-opacity="0.35" stroke-width="1.05"/><ellipse cx="854" cy="170" rx="77" ry="116" transform="rotate(6 854 170)" stroke-opacity="0.45" stroke-width="1.05"/><ellipse cx="854" cy="170" rx="101" ry="116" transform="rotate(18 854 170)" stroke-opacity="0.55" stroke-width="1.05"/>
+        <path d="M738 170C785 86 921 67 970 170C921 267 785 254 738 170" stroke="#ffb177" stroke-opacity=".65" stroke-width="1.15"/>
+        <path d="M738 182C790 235 914 97 970 158" stroke="#fff1d7" stroke-opacity=".7" stroke-width="1.1" stroke-dasharray="1 5"/>
+      </g>
+      <ellipse cx="854" cy="170" rx="180" ry="57" transform="rotate(-33 854 170)" stroke="url(#hot)" stroke-width="2.4" stroke-dasharray="296 640" stroke-linecap="round"/>
+      <ellipse cx="854" cy="170" rx="180" ry="57" transform="rotate(-33 854 170)" stroke="#ff7558" stroke-opacity=".17" stroke-width="1"/>
+      <ellipse cx="854" cy="170" rx="162" ry="43" transform="rotate(27 854 170)" stroke="#ff7558" stroke-opacity=".30" stroke-width="1" stroke-dasharray="5 7"/>
+      <path d="M968 71L1009 48H1061M741 264L705 284H655" stroke="#ff7558" stroke-opacity=".6" stroke-width="1.2"/>
+      <circle cx="968" cy="71" r="4" fill="#ffb177" stroke="none"/>
+      <circle cx="741" cy="264" r="4" fill="#ff7558" stroke="none"/>
+      <circle cx="854" cy="54" r="3" fill="#ffd2a8" stroke="none"/>
+      <circle cx="854" cy="286" r="3" fill="#ff7558" stroke="none"/>
+    </g>
+    <g font-family="monospace" font-size="11" fill="#c78374" letter-spacing="2">
+      <text x="1010" y="42">AGENT</text><text x="648" y="300">SIGNAL</text>
+    </g>
+    <path d="M1008 286h50m-42 7h42m-32 7h32" stroke="#ff6247" stroke-opacity=".7" stroke-width="2"/>
+    <rect x="1" y="1" width="1098" height="328" rx="13" fill="none" stroke="#35282b" stroke-width="1"/>
+  </g>
+</svg>
