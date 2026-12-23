@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 278" width="1000" height="278" role="img" aria-labelledby="title desc">
-<title id="title">Rafly Putera</title><desc id="desc">Senior software engineer. Applied AI, agentic workflows, and systems architecture.</desc>
+<title id="title">Intelligent Systems</title><desc id="desc">Senior software engineer. Applied AI, agentic workflows, and systems architecture.</desc>
 <defs>
  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c111b"/><stop offset="1" stop-color="#151c29"/></linearGradient>
  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#53efd0"/><stop offset="1" stop-color="#60a5fa"/></linearGradient>
@@ -13,9 +13,9 @@
  <g font-family="monospace">
   <circle cx="38" cy="37" r="5" fill="#53efd0"/><circle cx="55" cy="37" r="5" fill="#536579"/><circle cx="72" cy="37" r="5" fill="#536579"/>
   <text x="94" y="42" font-size="14" fill="#9baec3" letter-spacing="2">PROFILE / OVERVIEW</text>
-  <text x="42" y="91" font-size="15" font-weight="bold" fill="#53efd0" letter-spacing="3">SYSTEMS. AI. ENGINEERING.</text>
-  <text x="40" y="146" font-size="53" font-weight="bold" letter-spacing="-2" fill="#f4f7fb">RAFLY PUTERA</text>
-  <text x="43" y="180" font-size="21" fill="#b6c6d9">Senior Software Engineer</text>
+  <text x="42" y="91" font-size="15" font-weight="bold" fill="#53efd0" letter-spacing="3">DESIGN. BUILD. DELIVER.</text>
+  <text x="40" y="146" font-size="45" font-weight="bold" letter-spacing="-1.5" fill="#f4f7fb">INTELLIGENT SYSTEMS</text>
+  <text x="43" y="180" font-size="21" fill="#b6c6d9">From architecture to production.</text>
   <path d="M43 203H575" stroke="#37465a"/>
   <text x="43" y="234" font-size="14" fill="#d1deea" letter-spacing=".7">APPLIED AI  /  AGENTIC WORKFLOWS  /  ARCHITECTURE</text>
  </g>
