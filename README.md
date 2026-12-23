@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" alt="Intelligent systems — from architecture to production" width="100%" />
+  <img src="assets/systems-that-think.svg" alt="Systems that think. Software architecture, applied AI, and automation." width="100%" />
 </p>
 
 Senior software engineer based in Taipei, building software across full-stack systems, cloud infrastructure and applied AI.
