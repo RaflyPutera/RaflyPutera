@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 278" width="1000" height="278" role="img" aria-labelledby="title desc">
+<title id="title">Rafly Putera</title><desc id="desc">Senior software engineer. Applied AI, agentic workflows, and systems architecture.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c111b"/><stop offset="1" stop-color="#151c29"/></linearGradient>
+ <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#53efd0"/><stop offset="1" stop-color="#60a5fa"/></linearGradient>
+ <pattern id="grid" patternUnits="userSpaceOnUse" width="30" height="30"><path d="M30 0H0V30" fill="none" stroke="#90a4bd" stroke-opacity=".075" stroke-width="1"/></pattern>
+ <clipPath id="clip"><rect width="1000" height="278" rx="17"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+ <rect width="1000" height="278" fill="url(#bg)"/><rect width="1000" height="278" fill="url(#grid)"/>
+ <rect x="1" y="1" width="998" height="276" rx="16" fill="none" stroke="#263548" stroke-width="2"/>
+ <path d="M0 0H1000V5H0Z" fill="url(#accent)"/>
+ <g font-family="monospace">
+  <circle cx="38" cy="37" r="5" fill="#53efd0"/><circle cx="55" cy="37" r="5" fill="#536579"/><circle cx="72" cy="37" r="5" fill="#536579"/>
+  <text x="94" y="42" font-size="14" fill="#9baec3" letter-spacing="2">PROFILE / OVERVIEW</text>
+  <text x="42" y="91" font-size="15" font-weight="bold" fill="#53efd0" letter-spacing="3">SYSTEMS. AI. ENGINEERING.</text>
+  <text x="40" y="146" font-size="53" font-weight="bold" letter-spacing="-2" fill="#f4f7fb">RAFLY PUTERA</text>
+  <text x="43" y="180" font-size="21" fill="#b6c6d9">Senior Software Engineer</text>
+  <path d="M43 203H575" stroke="#37465a"/>
+  <text x="43" y="234" font-size="14" fill="#d1deea" letter-spacing=".7">APPLIED AI  /  AGENTIC WORKFLOWS  /  ARCHITECTURE</text>
+ </g>
+ <g transform="translate(809 139)">
+  <circle r="104" fill="none" stroke="#263748" stroke-width="1"/>
+  <circle r="76" fill="none" stroke="#355064" stroke-width="1" stroke-dasharray="4 7"/>
+  <circle r="46" fill="#102e34" stroke="#53efd0" stroke-width="1.5"/>
+  <path d="M-102 -8H-67L-39-29M-73 73L-35 35M39-29L74-57L103-57M39 29L72 65H114M0-104V-46M0 46V104" stroke="#66bfb9" stroke-opacity=".6" stroke-width="1.4" fill="none"/>
+  <circle cx="-102" cy="-8" r="4" fill="#53efd0"/><circle cx="-73" cy="73" r="4" fill="#6da9fc"/><circle cx="103" cy="-57" r="4" fill="#53efd0"/><circle cx="114" cy="65" r="4" fill="#6da9fc"/><circle cx="0" cy="-104" r="3.5" fill="#6da9fc"/><circle cx="0" cy="104" r="3.5" fill="#53efd0"/>
+  <text x="0" y="11" text-anchor="middle" font-family="monospace" font-size="32" font-weight="bold" fill="#53efd0">&lt;/&gt;</text>
+ </g>
+</g></svg>
